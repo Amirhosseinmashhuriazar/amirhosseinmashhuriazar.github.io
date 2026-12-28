@@ -7,3 +7,5 @@ pages:
     url: /research-projects
   - name: GitHub Projects
     url: /github-projects
+  - name: CV
+    url: /cv
