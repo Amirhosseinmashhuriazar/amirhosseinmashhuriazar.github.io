@@ -1,0 +1,111 @@
+---
+layout: default
+title: Curriculum Vitae
+navbar_title: CV
+pdf: /assets/files/Amirhossein_Mashhuriazar_CV.pdf
+---
+{% assign person = site.data.profile %}
+<style>
+  .cv-wrap {max-width:940px;margin:1rem auto 2.2rem;color:#243d50;overflow-wrap:anywhere}
+  .cv-wrap h1 {font-size:clamp(1.7rem,4vw,2.15rem);letter-spacing:-.025em;margin:0;color:#162f47}
+  .cv-wrap .cv-head,.cv-wrap .cv-links,.cv-wrap .cv-line {display:flex;gap:.35rem 1rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+  .cv-wrap .cv-head {align-items:center;margin-bottom:1.3rem;gap:1rem}
+  .cv-wrap a {color:#075e90;font-weight:700;text-underline-offset:3px}
+  .cv-wrap .cv-links {gap:1.1rem;align-items:center}
+  .cv-wrap .download {display:inline-block;background:#155985;color:white;border-radius:.5rem;padding:.65rem 1rem}
+  .cv-wrap .download:hover {background:#0e4368;text-decoration:none}
+  .cv-wrap .cv-paper {padding:clamp(1.2rem,4vw,2.6rem);background:white;border-radius:14px;border:1px solid #e1e8ed}
+  .cv-wrap .cv-name {font-size:1.55rem;color:#162f47;line-height:1.2;font-weight:700}
+  .cv-wrap p {margin:.25rem 0 0;line-height:1.55}
+  .cv-wrap h2 {font-size:1.1rem;font-weight:700;margin:1.65rem 0 .85rem;padding-bottom:.5rem;border-bottom:1px solid #d5e2eb;color:#006382}
+  .cv-wrap h3 {font-weight:700;font-size:1.03rem;margin:0;line-height:1.45;color:#162f47}
+  .cv-wrap .cv-entry {margin:.9rem 0;break-inside:avoid}
+  .cv-wrap .cv-when {font-size:.93rem;color:#526776;white-space:nowrap}
+  .cv-wrap .cv-contact {display:flex;gap:.25rem 1.2rem;flex-wrap:wrap;margin:.6rem 0 0}
+  .cv-wrap .cv-note {font-size:.92rem;color:#526776;margin-top:.22rem}
+  .cv-wrap a:focus-visible {outline:3px solid #1974a5;outline-offset:3px}
+  @media print {nav,footer,.cv-wrap .cv-links{display:none!important}body{padding:0!important}.cv-wrap .cv-paper{border:none;padding:0;box-shadow:none!important}.cv-wrap h2{break-after:avoid}}
+</style>
+<div class="cv-wrap">
+  <div class="cv-head">
+    <div>
+      <h1>Curriculum Vitae</h1>
+      <div class="cv-note">PDF updated December 2026 · 2 pages</div>
+    </div>
+    <div class="cv-links">
+      <a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">View PDF <i class="fas fa-arrow-up-right-from-square small" aria-hidden="true"></i></a>
+      <a class="download" href="{{ page.pdf | relative_url }}" download="Amirhossein_Mashhuriazar_CV.pdf"><i class="fas fa-download mr-1" aria-hidden="true"></i> Download CV</a>
+    </div>
+  </div>
+  <div class="cv-paper shadow-sm">
+    <header>
+      <div class="cv-name">{{ person.primary_name | escape }}</div>
+      <p>PhD Student in Mechanical and Mechatronics Engineering · University of Waterloo</p>
+      <div class="cv-contact">
+        <a href="mailto:{{ person.email | escape }}">{{ person.email | escape }}</a>
+        <a href="https://scholar.google.com/citations?user={{ person.gscholar | escape }}">Google Scholar</a>
+        <a href="https://github.com/{{ person.github | escape }}">GitHub</a>
+        <a href="https://www.linkedin.com/in/{{ person.linkedin | escape }}/">LinkedIn</a>
+      </div>
+    </header>
+    <section>
+      <h2>Education</h2>
+      {% for school in person.education %}
+      <div class="cv-entry">
+        <div class="cv-line"><h3>{{ school.name | escape }}</h3><span class="cv-when">{{ school.date | escape }}</span></div>
+        <p>{{ school.position | escape }}</p>
+        {% if school.name == "University of Waterloo" %}<p>Multi-Scale Additive Manufacturing Lab, supervised by Prof. Ehsan Toyserkani</p>{% endif %}
+      </div>
+      {% endfor %}
+    </section>
+    <section>
+      <h2>Research experience</h2>
+      <div class="cv-entry">
+        <div class="cv-line"><h3>Metal additive manufacturing · University of Waterloo</h3><span class="cv-when">2025–present</span></div>
+        <p>I study how heat flow during laser deposition affects cracking, microstructure, and strength in titanium alloys. I combine thermal imaging, microscopy, mechanical testing, and numerical modeling.</p>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><h3>In-service welding of X70 pipelines · Amirkabir University of Technology</h3><span class="cv-when">2021–2025</span></div>
+        <p>I combined welding trials and numerical simulations to study how welding conditions affect penetration and microstructure in pressurized steel pipelines.</p>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><h3>Welding and repair of IN-939 · Amirkabir University of Technology</h3><span class="cv-when">2017–2022</span></div>
+        <p>I studied how heat treatment and welding conditions affect cracking in a nickel-based superalloy, then evaluated the strength and corrosion resistance of repaired material.</p>
+      </div>
+      <a href="{{ '/research-projects' | relative_url }}">Explore research projects &rarr;</a>
+    </section>
+    <section>
+      <h2>Teaching experience</h2>
+      <div class="cv-entry">
+        <div class="cv-line"><h3>Teaching Assistant · University of Waterloo</h3><span class="cv-when">2025–present</span></div>
+        <p>ME 230, ME 435, ME 436, and MTE 545, including laboratory instruction in gas tungsten arc welding.</p>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><h3>Teaching Assistant · Amirkabir University of Technology</h3><span class="cv-when">2018–2019</span></div>
+        <p>Physical Chemistry of Materials</p>
+      </div>
+    </section>
+    <section>
+      <h2>Awards and funding</h2>
+      {% for award in person.awards %}
+      <div class="cv-entry cv-line"><h3>{{ award.name | escape }}</h3><span class="cv-when">{{ award.date | escape }}</span></div>
+      {% endfor %}
+    </section>
+    <section>
+      <h2>Methods and software</h2>
+      <p>Scanning electron microscopy, electron backscatter diffraction, thermal imaging, mechanical testing, finite element analysis, and Python programming.</p>
+      <p><a href="{{ '/github-projects' | relative_url }}">EBSD Map Studio and Moving Heat Source Calculator &rarr;</a></p>
+    </section>
+    <section>
+      <h2>Selected publications</h2>
+      {% assign selected = site.data.papers | where: "selected", true | sort: "date" | reverse %}
+      {% for paper in selected %}
+      <div class="cv-entry">
+        <h3><a href="{{ paper.links.DOI | escape }}">{{ paper.title | escape }}</a></h3>
+        <p class="cv-note"><em>{{ paper.pub | escape }}</em>{{ paper.pub_post | escape }} {{ paper.pub_date | escape }}</p>
+      </div>
+      {% endfor %}
+      <a href="{{ '/publications' | relative_url }}">View all {{ site.data.papers | size }} journal articles &rarr;</a>
+    </section>
+  </div>
+</div>
