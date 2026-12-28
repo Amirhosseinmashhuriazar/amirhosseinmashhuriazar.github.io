@@ -1,0 +1,66 @@
+---
+layout: projects
+title: Research Projects
+navbar_title: Research Projects
+intro: I study how heat and deformation change the structure and performance of metals during additive manufacturing, welding, and forming.
+projects:
+  - name: Building and repairing titanium aluminide components
+    category: Laser directed energy deposition
+    icon: layer-group
+    description: >-
+      I study how deposition conditions affect cracking, aluminum loss, and the shape of titanium aluminide parts. I combine thermal imaging, microscopy, and mechanical testing to connect the temperature history of a build to its microstructure and strength.
+
+  - name: Tracking powder capture during deposition
+    category: Process monitoring
+    icon: chart-line
+    description: >-
+      We used inline coherent imaging to track how much powder joins a part as it grows. This approach reveals changes in powder capture that a single measurement of the finished part can miss.
+    papers:
+      - id: powder-catchment
+        label: Research article
+
+  - name: Printing 316L stainless steel
+    category: Laser powder bed fusion
+    icon: cubes
+    description: >-
+      We studied how laser settings affect density and hardness, then compared parts printed in three orientations to see how build direction influences microstructure and mechanical performance at elevated temperatures.
+    papers:
+      - id: build-direction-316l
+        label: Build direction
+      - id: slm-316l
+        label: Density and hardness
+
+  - name: Repair welding of IN-939 superalloy
+    category: Welding metallurgy
+    icon: microscope
+    description: >-
+      I investigated how pre-weld heat treatment and heat input influence cracking near a weld. In related repair trials, we examined how welding with an IN-625 filler affects strength and corrosion resistance.
+    papers:
+      - id: repair-welding-in939
+        label: Repair welding
+      - id: pre-weld-in939
+        label: Heat treatment
+
+  - name: In-service welding of X70 gas pipelines
+    category: Thermal modeling
+    icon: temperature-half
+    description: >-
+      We combined welding trials with numerical simulations to study heat flow in pressurized pipelines. We examined how welding conditions affect penetration and the microstructure of the surrounding steel.
+    papers:
+      - id: pipeline-welding
+        label: Research article
+
+  - name: Metal forming and thermomechanical processing
+    category: Computational mechanics
+    icon: gears
+    description: >-
+      We used finite element analysis to study strain distribution and forming loads during rolling and twist extrusion. We also examined how controlled cooling changes the microstructure and strength of reinforcing steel.
+    papers:
+      - id: angular-rolling
+        label: Rolling
+      - id: twist-extrusion
+        label: Twist extrusion
+      - id: tempcore
+        label: Reinforcing steel
+---
+<a href="{{ '/publications' | relative_url }}">View all publications &rarr;</a>
