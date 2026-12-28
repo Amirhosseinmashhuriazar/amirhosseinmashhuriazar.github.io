@@ -1,0 +1,208 @@
+# List new papers here. Set selected to true for homepage highlights.
+- title: In-situ powder catchment efficiency measurement by inline coherent imaging in directed energy deposition
+  date: '2026-12-01'
+  selected: true
+  authors:
+  - S. A. A. Bozorgnia Tabary
+  - A. Mashhuriazar
+  - K. Shah
+  - S. Maleksaeedi
+  - M. K. Keshavarz
+  - E. Toyserkani
+  pub: Additive Manufacturing Letters
+  pub_post: ', Article 100433'
+  pub_date: (2026)
+  doi: 10.1016/j.addlet.2026.100433
+  links:
+    DOI: https://doi.org/10.1016/j.addlet.2026.100433
+    Dataset: https://doi.org/10.17632/s552t7cg69.1
+  abstract: How much powder becomes part of a build? We used inline coherent imaging to track how powder catchment efficiency changes during deposition.
+  id: powder-catchment
+- title: Impact of build direction on microstructure and high-temperature mechanical properties of SLM-fabricated 316L stainless steel
+  date: '2025-06-01'
+  selected: true
+  authors:
+  - M. Bakhtiarian
+  - M. Vafaei
+  - A. Mashhuriazar
+  - H. Omidvar
+  pub: Welding in the World
+  pub_post: ', 69, 1501–1514'
+  pub_date: (2025)
+  doi: 10.1007/s40194-025-02007-4
+  links:
+    DOI: https://doi.org/10.1007/s40194-025-02007-4
+  abstract: We compared 316L stainless steel printed in three orientations to study how build direction affects microstructure and mechanical performance at elevated temperatures.
+  id: build-direction-316l
+- title: An Investigation of the Effects of Parameters on the Development of Nuggets and the Tensile Properties of IN-625 During Resistance Spot Welding
+  date: '2024-08-01'
+  selected: false
+  authors:
+  - A. Mashhuriazar
+  - S. E. Mirsalehi
+  - K. Moradi
+  pub: Experimental Techniques
+  pub_post: ', 48, 735–745'
+  pub_date: (2024)
+  doi: 10.1007/s40799-023-00692-8
+  links:
+    DOI: https://doi.org/10.1007/s40799-023-00692-8
+  id: spot-welding-in625
+- title: The effects of SLM process parameters on the relative density and hardness of austenitic stainless steel 316L
+  date: '2024-03-01'
+  selected: false
+  authors:
+  - M. Bakhtiarian
+  - H. Omidvar
+  - A. Mashhuriazar
+  - Z. Sajuri
+  - C. H. Gur
+  pub: Journal of Materials Research and Technology
+  pub_post: ', 29, 1616–1629'
+  pub_date: (2024)
+  doi: 10.1016/j.jmrt.2024.01.237
+  links:
+    DOI: https://doi.org/10.1016/j.jmrt.2024.01.237
+  id: slm-316l
+- title: 'In-service welding of X70 steel gas pipeline: Numerical and experimental investigations'
+  date: '2023-09-01'
+  selected: false
+  authors:
+  - M. Vafaei
+  - A. Mashhuriazar
+  - H. Omidvar
+  - Z. Sajuri
+  pub: Journal of Materials Research and Technology
+  pub_post: ', 26, 6907–6918'
+  pub_date: (2023)
+  doi: 10.1016/j.jmrt.2023.09.006
+  links:
+    DOI: https://doi.org/10.1016/j.jmrt.2023.09.006
+  id: pipeline-welding
+- title: Investigating the Effects of Repair Welding on Microstructure, Mechanical Properties, and Corrosion Behavior of IN-939 Superalloy
+  date: '2023-07-01'
+  selected: true
+  authors:
+  - A. Mashhuriazar
+  - M. Badihehaghdam
+  - C. H. Gur
+  - M. T. Ertürk
+  - C. Batıgün
+  - S. Tirkes
+  - Z. Sajuri
+  pub: Journal of Materials Engineering and Performance
+  pub_post: ', 32, 7016–7028'
+  pub_date: (2023)
+  doi: 10.1007/s11665-022-07596-5
+  links:
+    DOI: https://doi.org/10.1007/s11665-022-07596-5
+  abstract: We examined how repair welding with an IN-625 filler changes the microstructure, mechanical properties, and corrosion resistance of IN-939.
+  id: repair-welding-in939
+- title: Finite Element Analysis and Optimization of Equal-Channel Angular Rolling Process by Using Taguchi Methodology
+  date: '2023-01-01'
+  selected: false
+  authors:
+  - A. Mashhuriazar
+  - A. Ebrahimzadeh Pilehrood
+  - H. Moghanni
+  - A. H. Baghdadi
+  - H. Omidvar
+  pub: Journal of Materials Engineering and Performance
+  pub_post: ', 32, 176–184'
+  pub_date: (2023)
+  doi: 10.1007/s11665-022-07100-z
+  links:
+    DOI: https://doi.org/10.1007/s11665-022-07100-z
+  id: angular-rolling
+- title: Effects of heat input on metallurgical behavior in HAZ of multi-pass and multi-layer welded IN-939 superalloy
+  date: '2021-11-01'
+  selected: false
+  authors:
+  - A. Mashhuriazar
+  - C. Hakan Gur
+  - Z. Sajuri
+  - H. Omidvar
+  pub: Journal of Materials Research and Technology
+  pub_post: ', 15, 1590–1603'
+  pub_date: (2021)
+  doi: 10.1016/j.jmrt.2021.08.113
+  links:
+    DOI: https://doi.org/10.1016/j.jmrt.2021.08.113
+  id: heat-input-in939
+- title: Experimental and Numerical Investigation on the Effect of the Tempcore Process Parameters on Microstructural Evolution and Mechanical Properties of Dual-Phase Steel Reinforcing
+    Rebars
+  date: '2021-10-01'
+  selected: false
+  authors:
+  - M. R. Akbarpour
+  - A. Mashhuriazar
+  - M. Daryani
+  pub: Metals and Materials International
+  pub_post: ', 27, 4074–4083'
+  pub_date: (2021)
+  doi: 10.1007/s12540-020-00840-4
+  links:
+    DOI: https://doi.org/10.1007/s12540-020-00840-4
+  id: tempcore
+- title: Effect of Laser Metal Deposition Parameters on the Characteristics of Stellite 6 Deposited Layers on Precipitation-Hardened Stainless Steel
+  date: '2021-09-01'
+  selected: false
+  authors:
+  - A. Ebrahimzadeh Pilehrood
+  - A. Mashhuriazar
+  - A. H. Baghdadi
+  - Z. Sajuri
+  - H. Omidvar
+  pub: Materials
+  pub_post: ', 14, 5662'
+  pub_date: (2021)
+  doi: 10.3390/ma14195662
+  links:
+    DOI: https://doi.org/10.3390/ma14195662
+  id: stellite-6
+- title: Tailoring twist extrusion process; the better strain behavior at the lower required loads
+  date: '2021-04-01'
+  selected: false
+  authors:
+  - Sh. Attarilar
+  - C. Gode
+  - M. H. Mashhuriazar
+  - M. Ebrahimi
+  pub: Journal of Alloys and Compounds
+  pub_post: ', 859, 157855'
+  pub_date: (2021)
+  doi: 10.1016/j.jallcom.2020.157855
+  links:
+    DOI: https://doi.org/10.1016/j.jallcom.2020.157855
+  id: twist-extrusion
+- title: Effect of Welding Parameters on the Liquation Cracking Behavior of High-Chromium Ni-Based Superalloy
+  date: '2020-12-01'
+  selected: false
+  authors:
+  - A. Mashhuriazar
+  - H. Omidvar
+  - C. H. Gur
+  - Z. Sajuri
+  pub: Journal of Materials Engineering and Performance
+  pub_post: ', 29, 7843–7852'
+  pub_date: (2020)
+  doi: 10.1007/s11665-020-05292-w
+  links:
+    DOI: https://doi.org/10.1007/s11665-020-05292-w
+  id: liquation-cracking
+- title: Effects of Pre-Weld Heat Treatment and Heat Input on Metallurgical and Mechanical Behaviour in HAZ of Multi-Pass Welded IN-939 Superalloy
+  date: '2020-11-01'
+  selected: false
+  authors:
+  - A. Mashhuriazar
+  - H. Omidvar
+  - Z. Sajuri
+  - C. H. Gur
+  - A. H. Baghdadi
+  pub: Metals
+  pub_post: ', 10, 1453'
+  pub_date: (2020)
+  doi: 10.3390/met10111453
+  links:
+    DOI: https://doi.org/10.3390/met10111453
+  id: pre-weld-in939
