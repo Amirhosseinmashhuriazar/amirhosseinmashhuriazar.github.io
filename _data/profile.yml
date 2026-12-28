@@ -15,26 +15,24 @@ linkedin: "amirhossein-mashhuriazar-567b88100"
 portrait_url: "https://github.com/Amirhosseinmashhuriazar.png"
 portrait_caption: "Amirhossein Mashhuriazar"
 
-short_bio_text_justify: false
+short_bio_text_justify: true
 short_bio: >-
   <p>
+    I study how manufacturing processes shape the microstructure and mechanical
+    properties of metals. My work spans metal additive manufacturing, welding,
+    and the repair of components made from high-performance alloys.
+  </p>
+  <p>
+    I combine microscopy, mechanical testing, and numerical modeling to understand
+    why metals behave differently when they are heated, cooled, or deformed.
+    I also develop software to analyze microstructures and simulate heat flow
+    during manufacturing.
+  </p>
+  <p>
     I am a PhD student in Mechanical and Mechatronics Engineering at the
-    University of Waterloo. I work with Prof. Ehsan Toyserkani in the
-    Multi-Scale Additive Manufacturing (MSAM) Lab.
-  </p>
-  <p>
-    My research explores how to build and repair titanium aluminide components
-    using laser directed energy deposition (L-DED). I study how repeated heating
-    and cooling affect cracking, aluminum loss, and microstructure in TiAl4822.
-    I combine thermal imaging, numerical modeling, electron backscatter
-    diffraction (EBSD), and mechanical testing to connect the thermal history
-    of a part to its strength.
-  </p>
-  <p>
-    My earlier work focused on preventing cracks during the welding and
-    repair of nickel-based superalloys. I also develop software for EBSD
-    analysis and heat transfer modeling.
-    You can find my publications on
+    University of Waterloo, where I work with Prof. Ehsan Toyserkani in the
+    Multi-Scale Additive Manufacturing (MSAM) Lab. You can explore my work
+    on my <a href="/publications">publications page</a> or on
     <a href="https://www.researchgate.net/profile/Amirhossein-Mashhuriazar">ResearchGate</a>.
   </p>
 
